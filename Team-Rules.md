@@ -2,8 +2,7 @@
 ### 1. 기본규칙
 * 특이사항 발생시 팀원들이 알 수 있도록 당일 회의시작 30분 전까지 팀장에게 알립니다.
 
-### 2. Issue 형식
-* Issue Card
+### 2. Issue Card 형식
 ````
 ## Fill the title according to the below form
 [Client/Server/Database] / [#이슈번호] / edit: [수정한 파일명]
