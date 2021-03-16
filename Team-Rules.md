@@ -4,7 +4,7 @@
 
 ### 2. Issue 형식
 * Issue Card
-```js
+````
 ## Fill the title according to the below form
 [Client/Server/Database] / [#이슈번호] / edit: [수정한 파일명]
 
