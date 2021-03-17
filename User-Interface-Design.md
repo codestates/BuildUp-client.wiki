@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary>로그아웃</summary>
+<summary>캘린더</summary>
 <div markdown="1">
     <div>- Todo list:Day</div>
     <div>- Todo list:Week</div>
