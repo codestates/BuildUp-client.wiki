@@ -23,8 +23,8 @@
 <details>
 <summary>로그아웃</summary>
 <div markdown="1">
-    - Todo list:Day
-    - Todo list:Week
-    - Todo list:Month
+    <article>- Todo list:Day</article>
+    <article>- Todo list:Week</article>
+    <article>- Todo list:Month</article>
 </div>
 </details>
