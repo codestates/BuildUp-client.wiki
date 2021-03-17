@@ -2,7 +2,6 @@
 
 ### wireframe #1
 <img src = "https://drive.google.com/uc?export=view&id=1aexDiwFdH2hRMikj7LRXvsAcr90lGZMl">    
-<img src = "https://drive.google.com/uc?export=view&id=1A1ri2TLZP8UoF51UT0fyhpQHC5K9oJ73">
 <img src = "https://drive.google.com/uc?export=view&id=1A1ri2TLZP8UoF51UT0fyhpQHC5K9oJ73">    
 <img src = "https://drive.google.com/uc?export=view&id=1uq5cLQ-GuDQIcljtmwHaTT80-ouxlOTd">    
 <img src = "https://drive.google.com/uc?export=view&id=13i_SsOEXLJLHFcUW_HT6XWq3TEuFiIFk">    
