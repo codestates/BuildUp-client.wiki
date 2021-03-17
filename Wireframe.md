@@ -1,5 +1,4 @@
-## BuildUp Wireframe
-
+### Build Up Wireframe
 <details>
 <summary>Wireframe 1</summary>
 <div markdown="1">
@@ -26,8 +25,6 @@
 </div>
 </details>
  
-## BuildUp Wireframe
-
 <details>
 <summary>Wireframe 2</summary>
 <div markdown="1">
