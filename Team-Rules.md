@@ -52,13 +52,47 @@ Urgency: High, Middle, Low
 * PR 내용은 Issue Card를 참고하여 작성합니다.
 
 ### 6. ESlint
-
+**Client Eslint, prettier settings**    
+devDependncy로 node packages를 설치해야 합니다.    
+````
+npm install prettier --save-dev
+npm install eslint-config-prettier --save-dev
+npm install eslint-plugin-prettier --save-dev
+````
+    
+package.json의 eslintConfig와 prettierrc.json이 아래내용과 일치하는지 확인합니다.    
 ```js
+// package.json
+{
+  "extends": [
+    "react-app",
+    "plugin:prettier/recommend"
+ ]
+}
 
+// .prettierrc.json
+{
+  "singleQuote": false,
+  "semi": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "printWidth": 80
+}
+
+// VSCode settings.json
+{
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true,
+        "source.fixAll": true,
+    },
+    "editor.formatOnSave": true,
+    // ESLint, Prettier의 Autofix on Save가 작동하지 않으면,
+    // 다음 코드를 입력하여 Formatter를 Prettier로 설정해야 한다.
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+}
 ````
 
 ### 7. node, nvm version
 * Node v14.16.0.
 * NPM v6.14.11
-
-### 8. File, Folder 
