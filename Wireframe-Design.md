@@ -1,4 +1,4 @@
-### BuildUp Wireframe
+#BuildUp Wireframe
 <details>
 <summary>Wireframe 1</summary>
 <div markdown="1">
