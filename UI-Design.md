@@ -1,8 +1,7 @@
 <details>
 <summary>메인 페이지</summary>
 <div markdown="1">
- <span>![이미지](https://drive.google.com/file/d/1z8Sd2chXP-t6cQKPk_wlcFogcf8-C85I/view?usp=sharing)</span>
-</div>
+![이미지](https://drive.google.com/file/d/1z8Sd2chXP-t6cQKPk_wlcFogcf8-C85I/view?usp=sharing)
 </details>
 <details>
 <summary>로그인</summary>
