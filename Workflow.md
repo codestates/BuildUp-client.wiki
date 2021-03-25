@@ -1,7 +1,7 @@
 ## BuildUp Client Workflow
 <img src = "https://drive.google.com/uc?export=view&id=1ryr2keaGKPazvPOdvma91FyPp-QHNyiX">
 
-
+## BuildUp Client GIF 
 <div>
 <div>회원가입 및 로그인</div>
 <div>
