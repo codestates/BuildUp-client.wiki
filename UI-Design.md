@@ -13,9 +13,12 @@
 </details>
 
 <details>
-<summary>로그아웃</summary>
+<summary>모달</summary>
 <div markdown="1">
- <span>여기다 이미지 넣으면됨</span>
+ <span><img src = "https://drive.google.com/drive/folders/18kS0QSUOIlRDXJj6Jdcd52VUKboNkeNi"/>
+<img src = "https://drive.google.com/drive/folders/18kS0QSUOIlRDXJj6Jdcd52VUKboNkeNi"/>
+<img src = "https://drive.google.com/drive/folders/18kS0QSUOIlRDXJj6Jdcd52VUKboNkeNi"/>
+<img src = "https://drive.google.com/drive/folders/18kS0QSUOIlRDXJj6Jdcd52VUKboNkeNi"/></span>
 
 </div>
 </details>
