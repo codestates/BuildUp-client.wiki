@@ -6,10 +6,9 @@
 * 1Day, 1Month TODO 리스트    
 * CRUD 기능이 담긴 캘린더    
 
-## Advanced
-* 메인 페이지 TODO    
-* 캘린더 위젯    
-* 게시판    
+## Advanced 
+* Weekly, Monthly캘린더를 캐러셀(carousel)을 이용해 전환   
+* 게시판
 
 ## Nightmare
 * 사용자의 TODO list 성취도를 높일 수 있는 레벨 시스템
