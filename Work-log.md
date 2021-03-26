@@ -12,6 +12,7 @@
 </div>
 </details>
 
+
 <details>
 <summary>홍성현</summary>
 <div>
@@ -26,6 +27,7 @@
 </div>
 </details>
 
+
 <details>
 <summary>전성재</summary>
 <div>
@@ -38,6 +40,7 @@
   * Back
 </div>
 </details>
+
 
 <details>
 <summary>김서경</summary>
