@@ -78,14 +78,23 @@
 - Position: Back-End
 - Skills: Node.js, Express, MySQL, Sequelize
 - Contributions
-  * SR
-    + Backend work flow 작성
-  * Back
-    + Node-Nginx 서버 구현
-    + User Controller(login, signup, userinfo)
-    + token 관련 기능
-    + 인증 middleware 작성
-    + Router 작성
-    + 배포 및 서버 설정 관리
+  1. Backend Workflow 작성
+     * 클라이언트 사이드와 서버 통신을 나타낸 Workflow 설계 및 작성
+     * 서버와 데이터베이스 통신을 나타낸 Workflow 설계 및 작성
+  2. Node.js-Nginx 서버 구현
+     * Express FrameWork
+  3. Controller 작성
+     * login
+     * signup
+     * user info
+  4. JWT를 이용한 토큰 인증 방식 구현
+     * 인증 미들웨어 작성
+  5. 데이터베이스 생성, 관리
+     * Sequelize를 이용한 MySQL DB 생성 및 CRUD 구현
+     * RDS를 이용한 데이터베이스 관리
+  6. 배포 및 서버 설정 관리
+     * Nginx를 이용한 프론트 배포
+     * AWS EC2/ ELB/ Route 53 을 이용한 https 서버 배포
+     
 </div>
 </details>
