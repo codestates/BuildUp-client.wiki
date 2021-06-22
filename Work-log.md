@@ -43,19 +43,6 @@
 <summary>전성재</summary>
 <div>
 
-- Position: Front-End
-- Skills: 
-- Contributions
-  * SR
-  * Front
-</div>
-</details>
-
-
-<details>
-<summary>홍성현</summary>
-<div>
-
 - Position: Back-End
 - Skills: Node.js, Express, MySQL, Sequelize
 - Contributions
@@ -67,6 +54,40 @@
     + 포스트맨을 통한 클라이언트 요청과 응답 확인 및 전반적인 오류코드 수정
     + Router 작성
     + sequelize를 활용한 데이터베이스 생산 및 관리 
+</div>
+</details>
+
+
+<details>
+<summary>홍성현</summary>
+<div>
+
+- Position:Front-End
+- Skills: React, Redux, CSS, JavaScript
+- Contributions
+  1. 와이어프레임 작성
+      * 각 페이지 구성 요소 설계 및 보조
+      * 컴포넌트 간 상호관계 설정 및 와이어프레임 Prototype 작성
+   2. 시스템 아키텍쳐 작성
+      * 클라이언트 사이드의 페이지 상호작용과 서버와 통신을 나타낸 Workflow 설계 및 작성및 보조
+   3. UI 설계
+      * Main page, Modal, Carousel, Profile 등 페이지 컴포넌트 및 HTML태그 설정
+      * 각 페이지 디자인 요소 및 애니메이션 효과 설계
+   4. 프론트엔드 작업환경 설정
+      * HTML, CSS 태그 및 문법 가이드 작성
+      * Git Branch 및 커밋 메세지 규칙 작성
+   5. Main Page
+      * Main Page 컴포넌트 UI구현
+      * Display Flex로 반응형 웹 구현
+      * 전반적인 페이지 UI구현
+      * 라우팅 기능 구현(history 구현)
+   6. Modal
+      * Modal UI 구현
+      * Login Form 디자인 및 버튼 효과 구현
+   7.MyPage
+      * MyPage 디자인 구현
+   8.ToDoCalender
+      * 전체적인 UI 디자인
 </div>
 </details>
 
